@@ -17,7 +17,7 @@ echo.
 
 echo [2/3] Starting FastAPI ML Backend Server...
 echo Launching uvicorn server on http://127.0.0.1:8000
-start "FastAPI ML Backend" cmd /k "python server.py"
+start "FastAPI ML Backend" cmd /k "cd backend && python server.py"
 echo.
 
 echo [3/3] Checking Frontend Node Dependencies...

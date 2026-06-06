@@ -40,7 +40,6 @@ echo [3/5] Creating .gitignore and Staging Files...
 (
 echo node_modules/
 echo __pycache__/
-echo *.pkl
 echo *.log
 echo .system_generated/
 echo .ipynb_checkpoints/
