@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.pkl
+*.log
+.system_generated/
+.ipynb_checkpoints/
+frontend/node_modules/
+frontend/dist/
+.env
